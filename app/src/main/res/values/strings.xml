@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">Craft Anything</string>
+    <string name="nav_workbench">Workbench</string>
+    <string name="nav_inspector">Inspector</string>
+    <string name="nav_studio">Studio</string>
+    <string name="nav_cli_mcp">CLI &amp; MCP</string>
+    <string name="nav_projects">Projects</string>
+    <string name="hero_subtitle">Software Exploration &amp; Clean-Room Rebuilding Engine</string>
+    <string name="mode_clean_room">Clean-Room</string>
+    <string name="mode_deep">Deep Mode</string>
+    <string name="mode_clean_room_desc">External behavioral inspection only. Internal bytecode and raw archives stay locked.</string>
+    <string name="mode_deep_desc">Full binary, DEX, AXML, ELF, archive, and raw script inspection unlocked.</string>
+    <string name="target_website">Website URL</string>
+    <string name="target_android_app">Installed App</string>
+    <string name="target_local_file">Local File / APK</string>
+    <string name="action_inspect">Inspect Target</string>
+    <string name="action_study">1. Study</string>
+    <string name="action_build">2. Build</string>
+    <string name="action_check">3. Check</string>
+    <string name="action_pick_file">Pick File or APK</string>
+    <string name="action_pick_app">Browse Device Apps</string>
+    <string name="empty_inspector_title">No Active Target Inspected</string>
+    <string name="empty_inspector_desc">Point Craft Anything at a Website URL, an Installed App, or a Local File on the Workbench to extract evidence.</string>
+    <string name="empty_studio_title">Study -> Build -> Check Pipeline Ready</string>
+    <string name="empty_studio_desc">Inspect a target first, then run Study to map its architecture, Build a clean-room implementation, and Check for gaps.</string>
+    <string name="empty_projects_title">No Saved Craft Workspaces</string>
+    <string name="empty_projects_desc">Every inspected target and generated Study-Build-Check workspace is saved locally for instant resume.</string>
+    <string name="clean_room_guard_title">Blocked by Clean-Room Guard</string>
+    <string name="clean_room_guard_desc">Internal source, DEX bytecode, and binary probes are restricted in Clean-Room Mode. Switch to Deep Mode to unlock.</string>
+    <string name="unlock_deep_mode">Enable Deep Mode</string>
+</resources>

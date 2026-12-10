@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">Craft Anything</string>
+    <string name="nav_workbench">المعمل</string>
+    <string name="nav_inspector">الفاحص</string>
+    <string name="nav_studio">الاستوديو</string>
+    <string name="nav_cli_mcp">CLI و MCP</string>
+    <string name="nav_projects">المشاريع</string>
+    <string name="hero_subtitle">محرك استكشاف البرمجيات وإعادة بنائها بالذكاء الاصطناعي</string>
+    <string name="mode_clean_room">الغرفة النظيفة</string>
+    <string name="mode_deep">الوضع العميق</string>
+    <string name="mode_clean_room_desc">فحص السلوك الخارجي فقط. تبقى الشيفرة الداخلية والملفات الثنائية مقفلة.</string>
+    <string name="mode_deep_desc">فتح فحص الباينري وDEX وAXML وELF والأرشيف والنصوص البرمجية بالكامل.</string>
+    <string name="target_website">رابط موقع</string>
+    <string name="target_android_app">تطبيق مثبت</string>
+    <string name="target_local_file">ملف محلي / APK</string>
+    <string name="action_inspect">فحص الهدف</string>
+    <string name="action_study">١. دراسة</string>
+    <string name="action_build">٢. بناء</string>
+    <string name="action_check">٣. تحقق</string>
+    <string name="action_pick_file">اختيار ملف أو APK</string>
+    <string name="action_pick_app">تصفح تطبيقات الجهاز</string>
+    <string name="empty_inspector_title">لا يوجد هدف مفحوص حالياً</string>
+    <string name="empty_inspector_desc">وجّه الأداة نحو رابط موقع أو تطبيق مثبت أو ملف محلي من المعمل لاستخراج الأدلة.</string>
+    <string name="empty_studio_title">مسار الدراسة والبناء والتحقق جاهز</string>
+    <string name="empty_studio_desc">افحص هدفاً أولاً، ثم شغّل الدراسة لتحليل البنية، والبناء لتوليد الكود، والتحقق لاكتشاف الفجوات.</string>
+    <string name="empty_projects_title">لا توجد مشاريع محفوظة بعد</string>
+    <string name="empty_projects_desc">يتم حفظ كل عملية فحص ودراسة وبناء محلياً للعودة إليها في أي وقت.</string>
+    <string name="clean_room_guard_title">محجوب بواسطة وضع الغرفة النظيفة</string>
+    <string name="clean_room_guard_desc">الفحص الداخلي للشيفرة وملفات DEX والباينري مقيد في وضع الغرفة النظيفة. فعّل الوضع العميق لفتحه.</string>
+    <string name="unlock_deep_mode">تفعيل الوضع العميق</string>
+</resources>

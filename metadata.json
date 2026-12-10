@@ -1,0 +1,6 @@
+{
+  "name": "Craft Anything",
+  "description": "Software exploration, inspection workbench, and clean-room Study-Build-Check AI studio for websites, APKs, and files.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
